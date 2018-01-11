@@ -16,7 +16,7 @@ hey everyone, I'll make this extremely quick and easy! You'll be contributing to
 
 That opens a fairly simple editor that uses markdown, with preview capability. Make the edits you like, and at the bottom it's good practice to put a simple message in the commit section. Commit directly to the master branch, don't worry about anything else (this is your own repo, after all). 
 
-That done, at the top of the page you'll notice tabs; the first is Code, followed by Pull Requests, Projects etc. Hit the Pull Requests tab and hit the green `New Pull Request" button. This will open the pull request dialog. Github already knows that your repo is a fork from IBM's, and it will show your changes against the ones in IBM's repo. You can scroll down some and take a look at the changes you've made, or click the green button at the top that says `Create Pull Request`. 
+That done, at the top of the page you'll notice tabs; the first is Code, followed by Pull Requests, Projects etc. Hit the Pull Requests tab and hit the green `New Pull Request` button. This will open the pull request dialog. Github already knows that your repo is a fork from IBM's, and it will show your changes against the ones in IBM's repo. You can scroll down some and take a look at the changes you've made, or click the green button at the top that says `Create Pull Request`. 
 
 Follow the dialog box (it should carry over the text from your previous commit), and that's it. Your PR will show up in the IBM repo under the Pull Requests tab here: [https://github.com/IBM/container-service-getting-started-wt/pulls](https://github.com/IBM/container-service-getting-started-wt/pulls). 
 
